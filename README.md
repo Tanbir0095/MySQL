@@ -39,3 +39,23 @@
 - **Reusability:** Makes net invoice sales data easily accessible for further SQL analysis.
 
 **Business Value:** This view helps analyze revenue after pre-invoice discounts, allowing businesses to understand discount impacts and evaluate sales performance across products, customers, markets, and fiscal years.
+
+
+### View 3: `net_sales`
+
+**Purpose:** This view calculates final net sales after deducting post-invoice discounts and other deductions from net invoice sales.
+
+**Source Views and Tables:**
+- `net_invoice_sales`
+- `fact_post_invoice_deductions`
+
+**Key Features & Benefits:**
+
+- **Final Net Sales Calculation:** Calculates sales revenue after applying pre-invoice and post-invoice deductions.
+- **Discount Analysis:** Evaluates the impact of post-invoice discounts and other deductions on revenue.
+- **Data Integration:** Combines invoice sales information with post-invoice deduction data.
+- **Query Simplification:** Reuses the previously created `net_invoice_sales` view.
+- **Business Performance Analysis:** Supports revenue analysis across products, customers, markets, and fiscal years.
+- **Power BI Readiness:** Provides structured sales data for business intelligence dashboards.
+
+**Business Value:** This view provides a more comprehensive picture of sales revenue by accounting for both pre-invoice and post-invoice deductions. It helps businesses analyze their net sales performance and understand the impact of different deductions on revenue.
