@@ -21,3 +21,21 @@
 - **Power BI Readiness:** Creates a structured dataset suitable for sales reporting and business intelligence dashboards.
 
 **Business Value:** This view simplifies sales data analysis by bringing essential business information into a single dataset, making it easier to analyze gross sales and pre-invoice discounts across products, customers, markets, and fiscal years.
+
+
+### View 2: `net_invoice_sales`
+
+**Purpose:** This view calculates net invoice sales by applying pre-invoice discounts to the total gross sales.
+
+**Source View:** `sales_preinv_discount`
+
+**Key Features & Benefits:**
+
+- **Net Sales Calculation:** Calculates net invoice sales after deducting pre-invoice discounts.
+- **Discount Impact Analysis:** Helps evaluate the impact of discounts on gross sales.
+- **Query Simplification:** Reuses the previously created `sales_preinv_discount` view instead of repeating complex JOIN operations.
+- **Data Consistency:** Centralizes the net invoice sales calculation.
+- **Business Intelligence:** Provides prepared data for revenue analysis and Power BI dashboards.
+- **Reusability:** Makes net invoice sales data easily accessible for further SQL analysis.
+
+**Business Value:** This view helps analyze revenue after pre-invoice discounts, allowing businesses to understand discount impacts and evaluate sales performance across products, customers, markets, and fiscal years.
